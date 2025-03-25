@@ -115,7 +115,7 @@ services:
       - MEILI_EXPERIMENTAL_DUMPESS_UPGRADE=true
     ports:
       - 7700:7700
-    #cap_add:  # uncomment this section if you experience permissions issues in podman 
+    #cap_add:  # uncomment this section if you experience permissions issues in podman
     #  - DAC_OVERRIDE
     volumes:
       - meili-data:/data.ms
@@ -124,7 +124,7 @@ services:
 
 volumes:
   mongo-data:
-  meili-data:
+
 networks:
   default:
     name: chat-server-for-agents
